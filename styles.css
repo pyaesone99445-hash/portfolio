@@ -304,19 +304,6 @@ a:focus-visible {
   object-position: center 30%;
 }
 
-.visual-caption {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin: 14px 0 0 4px;
-  color: var(--muted);
-  font-size: 0.82rem;
-}
-
-.visual-caption span {
-  color: var(--accent-2);
-}
-
 .section {
   width: min(100%, var(--content));
   margin: 0 auto;
